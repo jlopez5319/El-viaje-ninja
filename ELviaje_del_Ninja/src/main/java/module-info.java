@@ -8,4 +8,6 @@ module org.example.elviaje_del_ninja {
     opens org.example.elviaje_del_ninja.model to javafx.base;
 
     exports org.example.elviaje_del_ninja.app;
+    exports org.example.elviaje_del_ninja.controller;
+    exports org.example.elviaje_del_ninja.model;
 }
