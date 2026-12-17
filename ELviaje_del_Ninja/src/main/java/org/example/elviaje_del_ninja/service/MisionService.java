@@ -69,8 +69,25 @@ public class MisionService {
         mision.setEstado(Mision.ESTADO_PENDIENTE);
         mision.setNinjaAsignado(ninjaBD);
 
+        //adicional pedido por el profesor
+        int cantidad = 0;
+
+        for (Mision m : misionRepository.listarTodas()) {
+            if (m.getTipo().equals(mision.getTipo())
+                    && !m.getEstado().equals("Completada")) {
+                cantidad++;
+            }
+        }
+
+        if (cantidad >= 3) {
+            throw new IllegalArgumentException(
+                    "Máximo de 3 misiones activas por tipo."
+            );
+        }
+
         misionRepository.guardar(mision);
     }
+    //
 
     public List<Mision> listarTodas() throws SQLException {
         return misionRepository.listarTodas();
