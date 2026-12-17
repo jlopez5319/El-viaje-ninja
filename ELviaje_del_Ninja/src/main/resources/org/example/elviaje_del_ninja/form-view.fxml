@@ -9,63 +9,63 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox xmlns="http://javafx.com/javafx"
+<VBox stylesheets="@styles.css" xmlns="http://javafx.com/javafx"
       xmlns:fx="http://javafx.com/fxml"
       fx:controller="org.example.elviaje_del_ninja.app.HelloController"
       prefWidth="460.0" spacing="12.0"
-      style="-fx-background-color: #ffffff;">
+      styleClass="fondo-formulario">
 
     <padding>
         <Insets top="20.0" right="24.0" bottom="20.0" left="24.0"/>
     </padding>
 
     <Label text="Registrar Nueva Misión"
-           style="-fx-font-size: 18px; -fx-font-weight: bold; -fx-text-fill: #1e293b;"/>
+           styleClass="titulo-formulario"/>
 
     <Separator/>
 
     <VBox spacing="4.0">
-        <Label text="Título de la misión:" style="-fx-font-weight: bold;"/>
+        <Label text="Título de la misión:" styleClass="etiqueta-campo"/>
         <TextField fx:id="txtTitulo" promptText="Ej: Escolta del puente de la Niebla"/>
     </VBox>
 
     <VBox spacing="4.0">
-        <Label text="Tipo de misión:" style="-fx-font-weight: bold;"/>
+        <Label text="Tipo de misión:" styleClass="etiqueta-campo"/>
         <ComboBox fx:id="cmbTipo" maxWidth="Infinity"/>
         <Label fx:id="lblReglaCalculo" wrapText="true"
-               style="-fx-font-size: 11px; -fx-text-fill: #475569;"/>
+               styleClass="regla-calculo"/>
     </VBox>
 
     <VBox fx:id="boxAldea" spacing="4.0">
-        <Label text="Aldea destino:" style="-fx-font-weight: bold;"/>
+        <Label text="Aldea destino:" styleClass="etiqueta-campo"/>
         <TextField fx:id="txtAldeaDestino" promptText="Ej: Aldea de la Arena (Suna)"/>
     </VBox>
 
     <VBox fx:id="boxIsla" spacing="4.0" visible="false" managed="false">
-        <Label text="Distancia (km):" style="-fx-font-weight: bold;"/>
+        <Label text="Distancia (km):" styleClass="etiqueta-campo"/>
         <TextField fx:id="txtDistanciaKm" promptText="Ej: 15.5"/>
     </VBox>
 
     <VBox spacing="4.0">
-        <Label text="Recompensa base ($):" style="-fx-font-weight: bold;"/>
+        <Label text="Recompensa base ($):" styleClass="etiqueta-campo"/>
         <TextField fx:id="txtRecompensaBase" promptText="Ej: 10000"/>
     </VBox>
 
     <VBox spacing="4.0">
-        <Label text="Ninja asignado:" style="-fx-font-weight: bold;"/>
+        <Label text="Ninja asignado:" styleClass="etiqueta-campo"/>
         <ComboBox fx:id="cmbNinja" maxWidth="Infinity"/>
     </VBox>
 
     <Label fx:id="lblVistaPrevia" text="Recompensa neta estimada: $0"
-           style="-fx-font-weight: bold; -fx-text-fill: #1d4ed8; -fx-background-color: #eff6ff; -fx-padding: 8 10; -fx-background-radius: 6;"
+           styleClass="vista-previa"
            maxWidth="Infinity"/>
 
     <Separator/>
 
     <HBox spacing="10.0" alignment="CENTER_RIGHT">
         <Button text="Cancelar" onAction="#onCancelar"
-                style="-fx-background-color: #e2e8f0; -fx-text-fill: #1e293b; -fx-padding: 8 18; -fx-background-radius: 6;"/>
+                styleClass="boton-cancelar"/>
         <Button text="Guardar Misión" onAction="#onGuardar" defaultButton="true"
-                style="-fx-background-color: #2563eb; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 18; -fx-background-radius: 6;"/>
+                styleClass="boton-guardar"/>
     </HBox>
 </VBox>
