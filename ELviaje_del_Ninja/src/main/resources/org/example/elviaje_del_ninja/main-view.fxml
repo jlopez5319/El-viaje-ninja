@@ -4,15 +4,15 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-<BorderPane prefHeight="560.0" prefWidth="960.0" style="-fx-background-color: #f4f6f9;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.elviaje_del_ninja.controller.MainController">
+<BorderPane prefHeight="560.0" prefWidth="960.0" styleClass="fondo-principal" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.elviaje_del_ninja.controller.MainController">
 
     <top>
-        <VBox spacing="6.0" style="-fx-background-color: #1e293b;">
+        <VBox spacing="6.0" styleClass="encabezado">
             <padding>
                 <Insets bottom="18.0" left="22.0" right="22.0" top="18.0" />
             </padding>
-            <Label style="-fx-text-fill: white; -fx-font-size: 22px; -fx-font-weight: bold;" text="El Viaje Ninja" />
-            <Label style="-fx-text-fill: #cbd5e1; -fx-font-size: 13px;" />
+            <Label styleClass="titulo-principal" text="El Viaje Ninja" />
+            <Label styleClass="subtitulo" />
         </VBox>
     </top>
 
@@ -23,11 +23,12 @@
             </padding>
 
             <HBox alignment="CENTER_LEFT" spacing="10.0">
-                <Button onAction="#onNuevaMision" style="-fx-background-color: #2563eb; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 16; -fx-background-radius: 6;" text="+ Nueva Misión" />
-                <Button onAction="#onAvanzarEstado" style="-fx-background-color: #059669; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 16; -fx-background-radius: 6;" text="Avanzar Estado" />
-                <Button onAction="#onEliminarMision" style="-fx-background-color: #dc2626; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 8 16; -fx-background-radius: 6;" text="Eliminar Misión" />
+                <Button onAction="#onNuevaMision" styleClass="boton-nuevo" text="+ Nueva Misión" />
+                <Button onAction="#onAvanzarEstado" styleClass="boton-avanzar" text="Avanzar Estado" />
+                <Button onAction="#onEliminarMision" styleClass="boton-eliminar" text="Eliminar Misión" />
+
                 <Region HBox.hgrow="ALWAYS" />
-                <Button onAction="#onActualizar" style="-fx-background-color: #475569; -fx-text-fill: white; -fx-padding: 8 14; -fx-background-radius: 6;" text="Actualizar" />
+                <Button onAction="#onActualizar" styleClass="boton-actualizar" text="Actualizar" />
             </HBox>
 
             <TableView fx:id="tablaMisiones" VBox.vgrow="ALWAYS">
@@ -50,11 +51,11 @@
     <bottom>
         <VBox>
             <Separator />
-            <HBox alignment="CENTER_LEFT" style="-fx-background-color: #e2e8f0;">
+            <HBox alignment="CENTER_LEFT" styleClass="barra-estado">
                 <padding>
                     <Insets bottom="8.0" left="20.0" right="20.0" top="8.0" />
                 </padding>
-                <Label fx:id="lblEstado" style="-fx-text-fill: #334155; -fx-font-size: 12px;" text="Listo." />
+                <Label fx:id="lblEstado" styleClass="texto-estado" text="Listo." />
             </HBox>
         </VBox>
     </bottom>
