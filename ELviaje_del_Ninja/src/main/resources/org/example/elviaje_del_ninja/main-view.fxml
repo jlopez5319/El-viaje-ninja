@@ -11,7 +11,7 @@
             <padding>
                 <Insets bottom="18.0" left="22.0" right="22.0" top="18.0" />
             </padding>
-            <Label styleClass="titulo-principal" text="El Viaje Ninja" />
+            <Label styleClass="titulo-principal" text="El Viaje Del Ninja" />
             <Label styleClass="subtitulo" />
         </VBox>
     </top>
